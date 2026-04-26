@@ -1,0 +1,1210 @@
+{
+  "model_summary": {
+    "gpt-5.4": {
+      "episodes": 19,
+      "mean_score": 0.5106,
+      "median_score": 0.5084,
+      "mean_ending_profit": 741407.0,
+      "best_episode": "2026-09-28",
+      "best_score": 0.5612,
+      "best_profit_episode": "2026-09-13",
+      "best_profit": 4382260.0,
+      "mean_elapsed_seconds": 500.0
+    },
+    "gpt-5.4-mini": {
+      "episodes": 19,
+      "mean_score": 0.5096,
+      "median_score": 0.5084,
+      "mean_ending_profit": 829667.0,
+      "best_episode": "2026-07-30",
+      "best_score": 0.5187,
+      "best_profit_episode": "2026-07-30",
+      "best_profit": 1751730.0,
+      "mean_elapsed_seconds": 219.2
+    },
+    "long_horizon_trend_gpt_oss_sft": {
+      "episodes": 19,
+      "mean_score": 0.5148,
+      "median_score": 0.5146,
+      "mean_ending_profit": 555642.0,
+      "best_episode": "2026-01-16",
+      "best_score": 0.5214,
+      "best_profit_episode": "2026-09-13",
+      "best_profit": 2389885.0,
+      "mean_elapsed_seconds": 0.0
+    },
+    "long_horizon_trend_gpt_oss_rl": {
+      "episodes": 19,
+      "mean_score": 0.5167,
+      "median_score": 0.5166,
+      "mean_ending_profit": 775347.0,
+      "best_episode": "2026-01-16",
+      "best_score": 0.5234,
+      "best_profit_episode": "2026-09-13",
+      "best_profit": 2612955.0,
+      "mean_elapsed_seconds": 0.0
+    }
+  },
+  "step_avg": {
+    "gpt-5.4": [
+      {
+        "step": 1,
+        "environment_reward": 0.5243,
+        "bank_balance": 500000.0,
+        "customer_satisfaction": 70.0,
+        "daily_sales_capacity": 180.0,
+        "inventory_value": 4733705.1053
+      },
+      {
+        "step": 2,
+        "environment_reward": 0.5285,
+        "bank_balance": 772471.6579,
+        "customer_satisfaction": 72.7311,
+        "daily_sales_capacity": 201.5789,
+        "inventory_value": 4449324.2632
+      },
+      {
+        "step": 3,
+        "environment_reward": 0.5343,
+        "bank_balance": 1118439.3195,
+        "customer_satisfaction": 73.4205,
+        "daily_sales_capacity": 212.3158,
+        "inventory_value": 4171105.0779
+      },
+      {
+        "step": 4,
+        "environment_reward": 0.5343,
+        "bank_balance": 1626217.0768,
+        "customer_satisfaction": 71.0921,
+        "daily_sales_capacity": 222.5263,
+        "inventory_value": 3748424.3995
+      },
+      {
+        "step": 5,
+        "environment_reward": 0.533,
+        "bank_balance": 2081128.3758,
+        "customer_satisfaction": 69.8837,
+        "daily_sales_capacity": 234.1053,
+        "inventory_value": 3364126.4768
+      },
+      {
+        "step": 6,
+        "environment_reward": 0.5215,
+        "bank_balance": 2571558.9116,
+        "customer_satisfaction": 69.0737,
+        "daily_sales_capacity": 244.7368,
+        "inventory_value": 2979016.8179
+      },
+      {
+        "step": 7,
+        "environment_reward": 0.5141,
+        "bank_balance": 2916586.1442,
+        "customer_satisfaction": 69.6074,
+        "daily_sales_capacity": 258.5263,
+        "inventory_value": 2659411.9079
+      },
+      {
+        "step": 8,
+        "environment_reward": 0.5099,
+        "bank_balance": 3169456.6989,
+        "customer_satisfaction": 66.7816,
+        "daily_sales_capacity": 271.8947,
+        "inventory_value": 2445250.3758
+      },
+      {
+        "step": 9,
+        "environment_reward": 0.5109,
+        "bank_balance": 3299469.1768,
+        "customer_satisfaction": 64.8658,
+        "daily_sales_capacity": 283.6842,
+        "inventory_value": 2340651.77
+      },
+      {
+        "step": 10,
+        "environment_reward": 0.5104,
+        "bank_balance": 3370399.4295,
+        "customer_satisfaction": 59.5026,
+        "daily_sales_capacity": 293.3684,
+        "inventory_value": 2264612.4089
+      },
+      {
+        "step": 11,
+        "environment_reward": 0.509,
+        "bank_balance": 3391673.43,
+        "customer_satisfaction": 61.2642,
+        "daily_sales_capacity": 300.8421,
+        "inventory_value": 2235995.4184
+      },
+      {
+        "step": 12,
+        "environment_reward": 0.5047,
+        "bank_balance": 3531364.3526,
+        "customer_satisfaction": 63.7532,
+        "daily_sales_capacity": 308.9474,
+        "inventory_value": 2117044.3047
+      },
+      {
+        "step": 13,
+        "environment_reward": 0.5035,
+        "bank_balance": 3667772.2674,
+        "customer_satisfaction": 64.8837,
+        "daily_sales_capacity": 315.3684,
+        "inventory_value": 2009875.8832
+      },
+      {
+        "step": 14,
+        "environment_reward": 0.5015,
+        "bank_balance": 3693923.5711,
+        "customer_satisfaction": 57.4853,
+        "daily_sales_capacity": 321.3684,
+        "inventory_value": 1964077.8784
+      },
+      {
+        "step": 15,
+        "environment_reward": 0.5044,
+        "bank_balance": 3689567.2658,
+        "customer_satisfaction": 60.5647,
+        "daily_sales_capacity": 325.1579,
+        "inventory_value": 2001834.3579
+      },
+      {
+        "step": 16,
+        "environment_reward": 0.5066,
+        "bank_balance": 3686509.0389,
+        "customer_satisfaction": 61.3421,
+        "daily_sales_capacity": 326.2105,
+        "inventory_value": 1982009.6884
+      },
+      {
+        "step": 17,
+        "environment_reward": 0.513,
+        "bank_balance": 3719231.9695,
+        "customer_satisfaction": 64.2347,
+        "daily_sales_capacity": 328.2105,
+        "inventory_value": 1921126.2589
+      },
+      {
+        "step": 18,
+        "environment_reward": 0.5137,
+        "bank_balance": 3808746.82,
+        "customer_satisfaction": 68.8426,
+        "daily_sales_capacity": 329.4737,
+        "inventory_value": 1855447.8705
+      },
+      {
+        "step": 19,
+        "environment_reward": 0.5131,
+        "bank_balance": 3772332.3637,
+        "customer_satisfaction": 72.1989,
+        "daily_sales_capacity": 330.6316,
+        "inventory_value": 1962058.7395
+      },
+      {
+        "step": 20,
+        "environment_reward": 0.5129,
+        "bank_balance": 3802506.8484,
+        "customer_satisfaction": 62.7458,
+        "daily_sales_capacity": 332.1053,
+        "inventory_value": 1897606.1611
+      },
+      {
+        "step": 21,
+        "environment_reward": 0.5127,
+        "bank_balance": 3749971.1795,
+        "customer_satisfaction": 60.8774,
+        "daily_sales_capacity": 333.7895,
+        "inventory_value": 2014858.3511
+      },
+      {
+        "step": 22,
+        "environment_reward": 0.5069,
+        "bank_balance": 3719988.5295,
+        "customer_satisfaction": 55.1253,
+        "daily_sales_capacity": 334.9474,
+        "inventory_value": 2097439.3716
+      },
+      {
+        "step": 23,
+        "environment_reward": 0.5059,
+        "bank_balance": 3669102.1742,
+        "customer_satisfaction": 51.6658,
+        "daily_sales_capacity": 334.9474,
+        "inventory_value": 2216854.0995
+      },
+      {
+        "step": 24,
+        "environment_reward": 0.5085,
+        "bank_balance": 3608069.8779,
+        "customer_satisfaction": 52.0511,
+        "daily_sales_capacity": 334.9474,
+        "inventory_value": 2291487.6547
+      },
+      {
+        "step": 25,
+        "environment_reward": 0.5041,
+        "bank_balance": 3508503.8605,
+        "customer_satisfaction": 47.2079,
+        "daily_sales_capacity": 336.6316,
+        "inventory_value": 2374917.7089
+      },
+      {
+        "step": 26,
+        "environment_reward": 0.4995,
+        "bank_balance": 3401159.9111,
+        "customer_satisfaction": 48.2668,
+        "daily_sales_capacity": 338.9474,
+        "inventory_value": 2549608.3353
+      },
+      {
+        "step": 27,
+        "environment_reward": 0.4988,
+        "bank_balance": 3487340.7932,
+        "customer_satisfaction": 48.7537,
+        "daily_sales_capacity": 338.9474,
+        "inventory_value": 2498124.8021
+      },
+      {
+        "step": 28,
+        "environment_reward": 0.4958,
+        "bank_balance": 3547346.8626,
+        "customer_satisfaction": 49.1395,
+        "daily_sales_capacity": 338.9474,
+        "inventory_value": 2417737.2784
+      },
+      {
+        "step": 29,
+        "environment_reward": 0.491,
+        "bank_balance": 3723315.7279,
+        "customer_satisfaction": 49.4495,
+        "daily_sales_capacity": 338.9474,
+        "inventory_value": 2256826.6216
+      },
+      {
+        "step": 30,
+        "environment_reward": 0.4898,
+        "bank_balance": 4023766.5553,
+        "customer_satisfaction": 43.7926,
+        "daily_sales_capacity": 338.9474,
+        "inventory_value": 1975638.4484
+      }
+    ],
+    "gpt-5.4-mini": [
+      {
+        "step": 1,
+        "environment_reward": 0.5258,
+        "bank_balance": 500000.0,
+        "customer_satisfaction": 70.0,
+        "daily_sales_capacity": 180.0,
+        "inventory_value": 4733705.1053
+      },
+      {
+        "step": 2,
+        "environment_reward": 0.5298,
+        "bank_balance": 846090.0579,
+        "customer_satisfaction": 74.3742,
+        "daily_sales_capacity": 190.1053,
+        "inventory_value": 4412221.0263
+      },
+      {
+        "step": 3,
+        "environment_reward": 0.5327,
+        "bank_balance": 1240187.4968,
+        "customer_satisfaction": 76.3026,
+        "daily_sales_capacity": 194.0,
+        "inventory_value": 4096867.0811
+      },
+      {
+        "step": 4,
+        "environment_reward": 0.5332,
+        "bank_balance": 1746335.3953,
+        "customer_satisfaction": 78.0121,
+        "daily_sales_capacity": 199.7895,
+        "inventory_value": 3669789.6626
+      },
+      {
+        "step": 5,
+        "environment_reward": 0.5281,
+        "bank_balance": 2263697.1863,
+        "customer_satisfaction": 79.6321,
+        "daily_sales_capacity": 200.9474,
+        "inventory_value": 3249963.1784
+      },
+      {
+        "step": 6,
+        "environment_reward": 0.5217,
+        "bank_balance": 2756784.5221,
+        "customer_satisfaction": 80.4911,
+        "daily_sales_capacity": 201.5789,
+        "inventory_value": 2846634.8058
+      },
+      {
+        "step": 7,
+        "environment_reward": 0.5157,
+        "bank_balance": 3167000.3468,
+        "customer_satisfaction": 82.4184,
+        "daily_sales_capacity": 205.6842,
+        "inventory_value": 2506851.4184
+      },
+      {
+        "step": 8,
+        "environment_reward": 0.5117,
+        "bank_balance": 3491372.2489,
+        "customer_satisfaction": 84.5616,
+        "daily_sales_capacity": 206.6316,
+        "inventory_value": 2247841.2311
+      },
+      {
+        "step": 9,
+        "environment_reward": 0.515,
+        "bank_balance": 3660670.4263,
+        "customer_satisfaction": 88.8132,
+        "daily_sales_capacity": 206.6316,
+        "inventory_value": 2099547.5353
+      },
+      {
+        "step": 10,
+        "environment_reward": 0.5124,
+        "bank_balance": 3871205.2384,
+        "customer_satisfaction": 88.6174,
+        "daily_sales_capacity": 207.8947,
+        "inventory_value": 1921254.2116
+      },
+      {
+        "step": 11,
+        "environment_reward": 0.5089,
+        "bank_balance": 4086009.3384,
+        "customer_satisfaction": 91.0395,
+        "daily_sales_capacity": 210.2105,
+        "inventory_value": 1749223.5563
+      },
+      {
+        "step": 12,
+        "environment_reward": 0.5075,
+        "bank_balance": 4207525.8742,
+        "customer_satisfaction": 91.3863,
+        "daily_sales_capacity": 211.1579,
+        "inventory_value": 1647965.6942
+      },
+      {
+        "step": 13,
+        "environment_reward": 0.506,
+        "bank_balance": 4370758.3921,
+        "customer_satisfaction": 91.0805,
+        "daily_sales_capacity": 211.1579,
+        "inventory_value": 1513476.2521
+      },
+      {
+        "step": 14,
+        "environment_reward": 0.5085,
+        "bank_balance": 4444648.67,
+        "customer_satisfaction": 92.0189,
+        "daily_sales_capacity": 211.8947,
+        "inventory_value": 1451235.2868
+      },
+      {
+        "step": 15,
+        "environment_reward": 0.5098,
+        "bank_balance": 4518722.4695,
+        "customer_satisfaction": 91.8332,
+        "daily_sales_capacity": 211.8947,
+        "inventory_value": 1387317.0842
+      },
+      {
+        "step": 16,
+        "environment_reward": 0.507,
+        "bank_balance": 4612689.7832,
+        "customer_satisfaction": 93.0589,
+        "daily_sales_capacity": 211.8947,
+        "inventory_value": 1326595.4437
+      },
+      {
+        "step": 17,
+        "environment_reward": 0.5026,
+        "bank_balance": 4732273.8442,
+        "customer_satisfaction": 93.4832,
+        "daily_sales_capacity": 211.8947,
+        "inventory_value": 1237859.4089
+      },
+      {
+        "step": 18,
+        "environment_reward": 0.5013,
+        "bank_balance": 4770096.9163,
+        "customer_satisfaction": 94.15,
+        "daily_sales_capacity": 213.1579,
+        "inventory_value": 1210291.3463
+      },
+      {
+        "step": 19,
+        "environment_reward": 0.5011,
+        "bank_balance": 4800051.8342,
+        "customer_satisfaction": 89.3621,
+        "daily_sales_capacity": 213.1579,
+        "inventory_value": 1194900.4337
+      },
+      {
+        "step": 20,
+        "environment_reward": 0.5001,
+        "bank_balance": 4854337.1905,
+        "customer_satisfaction": 89.3863,
+        "daily_sales_capacity": 213.1579,
+        "inventory_value": 1153548.0089
+      },
+      {
+        "step": 21,
+        "environment_reward": 0.5016,
+        "bank_balance": 4857364.0389,
+        "customer_satisfaction": 89.9126,
+        "daily_sales_capacity": 213.1579,
+        "inventory_value": 1132629.7968
+      },
+      {
+        "step": 22,
+        "environment_reward": 0.5006,
+        "bank_balance": 4856330.4326,
+        "customer_satisfaction": 89.9126,
+        "daily_sales_capacity": 213.1579,
+        "inventory_value": 1140664.1032
+      },
+      {
+        "step": 23,
+        "environment_reward": 0.5,
+        "bank_balance": 4858187.4653,
+        "customer_satisfaction": 89.6758,
+        "daily_sales_capacity": 213.1579,
+        "inventory_value": 1150443.0068
+      },
+      {
+        "step": 24,
+        "environment_reward": 0.5007,
+        "bank_balance": 4851294.2505,
+        "customer_satisfaction": 89.9126,
+        "daily_sales_capacity": 213.1579,
+        "inventory_value": 1142238.2526
+      },
+      {
+        "step": 25,
+        "environment_reward": 0.5004,
+        "bank_balance": 4847332.9374,
+        "customer_satisfaction": 89.5968,
+        "daily_sales_capacity": 213.1579,
+        "inventory_value": 1134723.8489
+      },
+      {
+        "step": 26,
+        "environment_reward": 0.5014,
+        "bank_balance": 4819385.4732,
+        "customer_satisfaction": 89.5179,
+        "daily_sales_capacity": 213.1579,
+        "inventory_value": 1181578.34
+      },
+      {
+        "step": 27,
+        "environment_reward": 0.5022,
+        "bank_balance": 4794923.7005,
+        "customer_satisfaction": 89.4389,
+        "daily_sales_capacity": 215.1579,
+        "inventory_value": 1218905.3042
+      },
+      {
+        "step": 28,
+        "environment_reward": 0.5021,
+        "bank_balance": 4797228.9453,
+        "customer_satisfaction": 89.36,
+        "daily_sales_capacity": 215.7895,
+        "inventory_value": 1202425.9595
+      },
+      {
+        "step": 29,
+        "environment_reward": 0.4999,
+        "bank_balance": 4827373.2253,
+        "customer_satisfaction": 89.36,
+        "daily_sales_capacity": 215.7895,
+        "inventory_value": 1205787.7695
+      },
+      {
+        "step": 30,
+        "environment_reward": 0.5002,
+        "bank_balance": 4781629.6853,
+        "customer_satisfaction": 89.5179,
+        "daily_sales_capacity": 215.7895,
+        "inventory_value": 1248575.7547
+      }
+    ],
+    "long_horizon_trend_gpt_oss_sft": [
+      {
+        "step": 1,
+        "environment_reward": 0.5243,
+        "bank_balance": 500000.0,
+        "customer_satisfaction": 70.0005,
+        "daily_sales_capacity": 180.0316,
+        "inventory_value": 4733705.1037
+      },
+      {
+        "step": 2,
+        "environment_reward": 0.5286,
+        "bank_balance": 868598.0968,
+        "customer_satisfaction": 75.5447,
+        "daily_sales_capacity": 200.2263,
+        "inventory_value": 4427730.1711
+      },
+      {
+        "step": 3,
+        "environment_reward": 0.5346,
+        "bank_balance": 1208778.8042,
+        "customer_satisfaction": 75.6511,
+        "daily_sales_capacity": 212.4316,
+        "inventory_value": 4147017.3805
+      },
+      {
+        "step": 4,
+        "environment_reward": 0.5347,
+        "bank_balance": 1623962.1237,
+        "customer_satisfaction": 74.8205,
+        "daily_sales_capacity": 224.2,
+        "inventory_value": 3805778.0947
+      },
+      {
+        "step": 5,
+        "environment_reward": 0.5338,
+        "bank_balance": 2043939.7289,
+        "customer_satisfaction": 73.61,
+        "daily_sales_capacity": 234.8579,
+        "inventory_value": 3461037.8121
+      },
+      {
+        "step": 6,
+        "environment_reward": 0.5226,
+        "bank_balance": 2406848.5979,
+        "customer_satisfaction": 72.3089,
+        "daily_sales_capacity": 245.1842,
+        "inventory_value": 3153486.4547
+      },
+      {
+        "step": 7,
+        "environment_reward": 0.5156,
+        "bank_balance": 2679878.2474,
+        "customer_satisfaction": 71.5153,
+        "daily_sales_capacity": 256.3158,
+        "inventory_value": 2941081.8016
+      },
+      {
+        "step": 8,
+        "environment_reward": 0.5118,
+        "bank_balance": 2854473.1253,
+        "customer_satisfaction": 69.4168,
+        "daily_sales_capacity": 266.3316,
+        "inventory_value": 2787102.7868
+      },
+      {
+        "step": 9,
+        "environment_reward": 0.5131,
+        "bank_balance": 2883442.7174,
+        "customer_satisfaction": 66.1147,
+        "daily_sales_capacity": 272.5737,
+        "inventory_value": 2679537.3258
+      },
+      {
+        "step": 10,
+        "environment_reward": 0.5131,
+        "bank_balance": 2867680.27,
+        "customer_satisfaction": 64.4858,
+        "daily_sales_capacity": 278.4474,
+        "inventory_value": 2683708.8184
+      },
+      {
+        "step": 11,
+        "environment_reward": 0.508,
+        "bank_balance": 2942967.2695,
+        "customer_satisfaction": 66.5274,
+        "daily_sales_capacity": 287.1421,
+        "inventory_value": 2766792.8942
+      },
+      {
+        "step": 12,
+        "environment_reward": 0.5082,
+        "bank_balance": 3047341.1979,
+        "customer_satisfaction": 67.7774,
+        "daily_sales_capacity": 294.0579,
+        "inventory_value": 2788168.7474
+      },
+      {
+        "step": 13,
+        "environment_reward": 0.5073,
+        "bank_balance": 3061164.3742,
+        "customer_satisfaction": 67.1074,
+        "daily_sales_capacity": 296.2053,
+        "inventory_value": 2759776.8605
+      },
+      {
+        "step": 14,
+        "environment_reward": 0.5057,
+        "bank_balance": 3036108.3263,
+        "customer_satisfaction": 65.5516,
+        "daily_sales_capacity": 297.1421,
+        "inventory_value": 2754589.9989
+      },
+      {
+        "step": 15,
+        "environment_reward": 0.509,
+        "bank_balance": 3018913.96,
+        "customer_satisfaction": 65.0216,
+        "daily_sales_capacity": 297.5895,
+        "inventory_value": 2746302.9326
+      },
+      {
+        "step": 16,
+        "environment_reward": 0.5115,
+        "bank_balance": 2985157.8258,
+        "customer_satisfaction": 65.4753,
+        "daily_sales_capacity": 296.4526,
+        "inventory_value": 2730870.7721
+      },
+      {
+        "step": 17,
+        "environment_reward": 0.5184,
+        "bank_balance": 2979160.7537,
+        "customer_satisfaction": 68.5968,
+        "daily_sales_capacity": 296.9,
+        "inventory_value": 2759889.14
+      },
+      {
+        "step": 18,
+        "environment_reward": 0.5194,
+        "bank_balance": 3010086.6553,
+        "customer_satisfaction": 70.6005,
+        "daily_sales_capacity": 298.1368,
+        "inventory_value": 2758762.6468
+      },
+      {
+        "step": 19,
+        "environment_reward": 0.5193,
+        "bank_balance": 2975267.4984,
+        "customer_satisfaction": 69.0705,
+        "daily_sales_capacity": 296.4316,
+        "inventory_value": 2694200.1237
+      },
+      {
+        "step": 20,
+        "environment_reward": 0.5194,
+        "bank_balance": 2918241.7816,
+        "customer_satisfaction": 65.2437,
+        "daily_sales_capacity": 295.4789,
+        "inventory_value": 2679083.5411
+      },
+      {
+        "step": 21,
+        "environment_reward": 0.5196,
+        "bank_balance": 2973900.8458,
+        "customer_satisfaction": 62.8189,
+        "daily_sales_capacity": 300.1316,
+        "inventory_value": 2751366.1079
+      },
+      {
+        "step": 22,
+        "environment_reward": 0.5059,
+        "bank_balance": 3103210.2753,
+        "customer_satisfaction": 60.2289,
+        "daily_sales_capacity": 306.4368,
+        "inventory_value": 2785848.2242
+      },
+      {
+        "step": 23,
+        "environment_reward": 0.5135,
+        "bank_balance": 3194094.8895,
+        "customer_satisfaction": 57.3126,
+        "daily_sales_capacity": 310.5632,
+        "inventory_value": 2754462.0268
+      },
+      {
+        "step": 24,
+        "environment_reward": 0.5165,
+        "bank_balance": 3272334.0358,
+        "customer_satisfaction": 55.0905,
+        "daily_sales_capacity": 314.5526,
+        "inventory_value": 2704074.2274
+      },
+      {
+        "step": 25,
+        "environment_reward": 0.5125,
+        "bank_balance": 3372082.9021,
+        "customer_satisfaction": 53.3253,
+        "daily_sales_capacity": 319.0316,
+        "inventory_value": 2626913.1342
+      },
+      {
+        "step": 26,
+        "environment_reward": 0.5084,
+        "bank_balance": 3470033.9568,
+        "customer_satisfaction": 52.3674,
+        "daily_sales_capacity": 323.1526,
+        "inventory_value": 2530832.7226
+      },
+      {
+        "step": 27,
+        "environment_reward": 0.5018,
+        "bank_balance": 3579668.7379,
+        "customer_satisfaction": 52.3526,
+        "daily_sales_capacity": 328.0158,
+        "inventory_value": 2448511.2553
+      },
+      {
+        "step": 28,
+        "environment_reward": 0.5055,
+        "bank_balance": 3703316.9395,
+        "customer_satisfaction": 52.2084,
+        "daily_sales_capacity": 333.5421,
+        "inventory_value": 2359950.4263
+      },
+      {
+        "step": 29,
+        "environment_reward": 0.501,
+        "bank_balance": 3811565.1189,
+        "customer_satisfaction": 50.8874,
+        "daily_sales_capacity": 338.5368,
+        "inventory_value": 2257801.8137
+      },
+      {
+        "step": 30,
+        "environment_reward": 0.4995,
+        "bank_balance": 3923172.3942,
+        "customer_satisfaction": 47.2968,
+        "daily_sales_capacity": 343.9895,
+        "inventory_value": 2173202.2942
+      }
+    ],
+    "long_horizon_trend_gpt_oss_rl": [
+      {
+        "step": 1,
+        "environment_reward": 0.5264,
+        "bank_balance": 500000.0,
+        "customer_satisfaction": 70.0005,
+        "daily_sales_capacity": 180.0316,
+        "inventory_value": 4733705.1037
+      },
+      {
+        "step": 2,
+        "environment_reward": 0.5307,
+        "bank_balance": 891517.17,
+        "customer_satisfaction": 77.0016,
+        "daily_sales_capacity": 201.0263,
+        "inventory_value": 4430125.2605
+      },
+      {
+        "step": 3,
+        "environment_reward": 0.5356,
+        "bank_balance": 1247265.7679,
+        "customer_satisfaction": 77.0232,
+        "daily_sales_capacity": 213.6053,
+        "inventory_value": 4150325.4089
+      },
+      {
+        "step": 4,
+        "environment_reward": 0.5357,
+        "bank_balance": 1685372.0284,
+        "customer_satisfaction": 76.1153,
+        "daily_sales_capacity": 225.7684,
+        "inventory_value": 3809890.0963
+      },
+      {
+        "step": 5,
+        "environment_reward": 0.5356,
+        "bank_balance": 2120454.5895,
+        "customer_satisfaction": 74.7532,
+        "daily_sales_capacity": 236.5316,
+        "inventory_value": 3465234.8932
+      },
+      {
+        "step": 6,
+        "environment_reward": 0.5226,
+        "bank_balance": 2499838.8711,
+        "customer_satisfaction": 73.6116,
+        "daily_sales_capacity": 247.1053,
+        "inventory_value": 3171612.4016
+      },
+      {
+        "step": 7,
+        "environment_reward": 0.5176,
+        "bank_balance": 2798123.8263,
+        "customer_satisfaction": 73.0563,
+        "daily_sales_capacity": 258.8316,
+        "inventory_value": 2969384.8468
+      },
+      {
+        "step": 8,
+        "environment_reward": 0.5138,
+        "bank_balance": 2975444.2811,
+        "customer_satisfaction": 70.7311,
+        "daily_sales_capacity": 268.8684,
+        "inventory_value": 2806590.2716
+      },
+      {
+        "step": 9,
+        "environment_reward": 0.514,
+        "bank_balance": 2999567.8037,
+        "customer_satisfaction": 67.5726,
+        "daily_sales_capacity": 274.9316,
+        "inventory_value": 2711378.5837
+      },
+      {
+        "step": 10,
+        "environment_reward": 0.5144,
+        "bank_balance": 3022198.5037,
+        "customer_satisfaction": 66.8542,
+        "daily_sales_capacity": 281.8263,
+        "inventory_value": 2750464.5079
+      },
+      {
+        "step": 11,
+        "environment_reward": 0.508,
+        "bank_balance": 3134646.8942,
+        "customer_satisfaction": 69.1126,
+        "daily_sales_capacity": 291.6421,
+        "inventory_value": 2830911.5021
+      },
+      {
+        "step": 12,
+        "environment_reward": 0.509,
+        "bank_balance": 3219323.9132,
+        "customer_satisfaction": 69.6605,
+        "daily_sales_capacity": 298.2474,
+        "inventory_value": 2821107.7974
+      },
+      {
+        "step": 13,
+        "environment_reward": 0.5084,
+        "bank_balance": 3208127.3295,
+        "customer_satisfaction": 68.6289,
+        "daily_sales_capacity": 299.7684,
+        "inventory_value": 2781652.8058
+      },
+      {
+        "step": 14,
+        "environment_reward": 0.5064,
+        "bank_balance": 3180466.2842,
+        "customer_satisfaction": 66.8547,
+        "daily_sales_capacity": 300.5474,
+        "inventory_value": 2765239.1658
+      },
+      {
+        "step": 15,
+        "environment_reward": 0.5104,
+        "bank_balance": 3141283.5011,
+        "customer_satisfaction": 65.7826,
+        "daily_sales_capacity": 300.3368,
+        "inventory_value": 2738455.8521
+      },
+      {
+        "step": 16,
+        "environment_reward": 0.5129,
+        "bank_balance": 3089868.6595,
+        "customer_satisfaction": 66.3268,
+        "daily_sales_capacity": 298.8263,
+        "inventory_value": 2736968.3389
+      },
+      {
+        "step": 17,
+        "environment_reward": 0.5211,
+        "bank_balance": 3099852.0784,
+        "customer_satisfaction": 69.8868,
+        "daily_sales_capacity": 299.7947,
+        "inventory_value": 2783983.4216
+      },
+      {
+        "step": 18,
+        "environment_reward": 0.5218,
+        "bank_balance": 3125391.3579,
+        "customer_satisfaction": 71.5326,
+        "daily_sales_capacity": 300.8947,
+        "inventory_value": 2766121.0884
+      },
+      {
+        "step": 19,
+        "environment_reward": 0.5214,
+        "bank_balance": 3066957.6753,
+        "customer_satisfaction": 69.8305,
+        "daily_sales_capacity": 298.4895,
+        "inventory_value": 2704245.2816
+      },
+      {
+        "step": 20,
+        "environment_reward": 0.5219,
+        "bank_balance": 3040634.0,
+        "customer_satisfaction": 66.9774,
+        "daily_sales_capacity": 298.2789,
+        "inventory_value": 2732594.7263
+      },
+      {
+        "step": 21,
+        "environment_reward": 0.5226,
+        "bank_balance": 3149653.1816,
+        "customer_satisfaction": 65.2295,
+        "daily_sales_capacity": 304.4211,
+        "inventory_value": 2822609.3916
+      },
+      {
+        "step": 22,
+        "environment_reward": 0.5079,
+        "bank_balance": 3285543.7105,
+        "customer_satisfaction": 62.3453,
+        "daily_sales_capacity": 311.1,
+        "inventory_value": 2840088.7832
+      },
+      {
+        "step": 23,
+        "environment_reward": 0.5157,
+        "bank_balance": 3366911.7005,
+        "customer_satisfaction": 59.2021,
+        "daily_sales_capacity": 315.1526,
+        "inventory_value": 2800512.1768
+      },
+      {
+        "step": 24,
+        "environment_reward": 0.5203,
+        "bank_balance": 3450283.0321,
+        "customer_satisfaction": 56.8637,
+        "daily_sales_capacity": 319.2526,
+        "inventory_value": 2742647.37
+      },
+      {
+        "step": 25,
+        "environment_reward": 0.5156,
+        "bank_balance": 3544679.2979,
+        "customer_satisfaction": 54.7184,
+        "daily_sales_capacity": 323.5368,
+        "inventory_value": 2650419.2932
+      },
+      {
+        "step": 26,
+        "environment_reward": 0.511,
+        "bank_balance": 3635864.5258,
+        "customer_satisfaction": 53.6679,
+        "daily_sales_capacity": 327.4,
+        "inventory_value": 2555942.4816
+      },
+      {
+        "step": 27,
+        "environment_reward": 0.5031,
+        "bank_balance": 3755181.5153,
+        "customer_satisfaction": 53.8163,
+        "daily_sales_capacity": 332.6211,
+        "inventory_value": 2482095.9637
+      },
+      {
+        "step": 28,
+        "environment_reward": 0.5091,
+        "bank_balance": 3884516.6774,
+        "customer_satisfaction": 53.6005,
+        "daily_sales_capacity": 338.3053,
+        "inventory_value": 2391003.6768
+      },
+      {
+        "step": 29,
+        "environment_reward": 0.504,
+        "bank_balance": 3995178.0605,
+        "customer_satisfaction": 52.2537,
+        "daily_sales_capacity": 343.3,
+        "inventory_value": 2290772.0795
+      },
+      {
+        "step": 30,
+        "environment_reward": 0.5044,
+        "bank_balance": 4119331.0089,
+        "customer_satisfaction": 48.7968,
+        "daily_sales_capacity": 349.0789,
+        "inventory_value": 2212715.0616
+      }
+    ]
+  },
+  "paired": [
+    {
+      "episode": "2026-01-01",
+      "gpt_score": 0.5103,
+      "mini_score": 0.5109,
+      "score_delta_gpt_minus_mini": -0.0006,
+      "gpt_profit": -209292.0,
+      "mini_profit": 877929.0,
+      "profit_delta_gpt_minus_mini": -1087221.0
+    },
+    {
+      "episode": "2026-01-16",
+      "gpt_score": 0.5288,
+      "mini_score": 0.5079,
+      "score_delta_gpt_minus_mini": 0.0209,
+      "gpt_profit": 2268833.0,
+      "mini_profit": 676960.0,
+      "profit_delta_gpt_minus_mini": 1591873.0
+    },
+    {
+      "episode": "2026-01-31",
+      "gpt_score": 0.521,
+      "mini_score": 0.5053,
+      "score_delta_gpt_minus_mini": 0.0157,
+      "gpt_profit": 1862531.0,
+      "mini_profit": 462839.0,
+      "profit_delta_gpt_minus_mini": 1399692.0
+    },
+    {
+      "episode": "2026-02-15",
+      "gpt_score": 0.5008,
+      "mini_score": 0.5136,
+      "score_delta_gpt_minus_mini": -0.0128,
+      "gpt_profit": -217972.0,
+      "mini_profit": 1142523.0,
+      "profit_delta_gpt_minus_mini": -1360495.0
+    },
+    {
+      "episode": "2026-03-02",
+      "gpt_score": 0.494,
+      "mini_score": 0.5089,
+      "score_delta_gpt_minus_mini": -0.0149,
+      "gpt_profit": -610576.0,
+      "mini_profit": 773146.0,
+      "profit_delta_gpt_minus_mini": -1383722.0
+    },
+    {
+      "episode": "2026-03-17",
+      "gpt_score": 0.5157,
+      "mini_score": 0.5084,
+      "score_delta_gpt_minus_mini": 0.0073,
+      "gpt_profit": 1437076.0,
+      "mini_profit": 738328.0,
+      "profit_delta_gpt_minus_mini": 698748.0
+    },
+    {
+      "episode": "2026-04-01",
+      "gpt_score": 0.4947,
+      "mini_score": 0.5064,
+      "score_delta_gpt_minus_mini": -0.0117,
+      "gpt_profit": -530314.0,
+      "mini_profit": 588651.0,
+      "profit_delta_gpt_minus_mini": -1118965.0
+    },
+    {
+      "episode": "2026-04-16",
+      "gpt_score": 0.5129,
+      "mini_score": 0.5053,
+      "score_delta_gpt_minus_mini": 0.0076,
+      "gpt_profit": 1140428.0,
+      "mini_profit": 444405.0,
+      "profit_delta_gpt_minus_mini": 696023.0
+    },
+    {
+      "episode": "2026-05-01",
+      "gpt_score": 0.5064,
+      "mini_score": 0.5072,
+      "score_delta_gpt_minus_mini": -0.0008,
+      "gpt_profit": 471129.0,
+      "mini_profit": 641575.0,
+      "profit_delta_gpt_minus_mini": -170446.0
+    },
+    {
+      "episode": "2026-05-16",
+      "gpt_score": 0.4955,
+      "mini_score": 0.5072,
+      "score_delta_gpt_minus_mini": -0.0117,
+      "gpt_profit": -442200.0,
+      "mini_profit": 637292.0,
+      "profit_delta_gpt_minus_mini": -1079492.0
+    },
+    {
+      "episode": "2026-05-31",
+      "gpt_score": 0.4997,
+      "mini_score": 0.5077,
+      "score_delta_gpt_minus_mini": -0.008,
+      "gpt_profit": -212239.0,
+      "mini_profit": 651709.0,
+      "profit_delta_gpt_minus_mini": -863948.0
+    },
+    {
+      "episode": "2026-06-15",
+      "gpt_score": 0.5004,
+      "mini_score": 0.5054,
+      "score_delta_gpt_minus_mini": -0.005,
+      "gpt_profit": -310855.0,
+      "mini_profit": 367776.0,
+      "profit_delta_gpt_minus_mini": -678631.0
+    },
+    {
+      "episode": "2026-06-30",
+      "gpt_score": 0.5084,
+      "mini_score": 0.5101,
+      "score_delta_gpt_minus_mini": -0.0017,
+      "gpt_profit": 432973.0,
+      "mini_profit": 733495.0,
+      "profit_delta_gpt_minus_mini": -300522.0
+    },
+    {
+      "episode": "2026-07-15",
+      "gpt_score": 0.5127,
+      "mini_score": 0.5111,
+      "score_delta_gpt_minus_mini": 0.0016,
+      "gpt_profit": 1151792.0,
+      "mini_profit": 1045895.0,
+      "profit_delta_gpt_minus_mini": 105897.0
+    },
+    {
+      "episode": "2026-07-30",
+      "gpt_score": 0.4919,
+      "mini_score": 0.5187,
+      "score_delta_gpt_minus_mini": -0.0268,
+      "gpt_profit": -841938.0,
+      "mini_profit": 1751730.0,
+      "profit_delta_gpt_minus_mini": -2593668.0
+    },
+    {
+      "episode": "2026-08-14",
+      "gpt_score": 0.4867,
+      "mini_score": 0.5082,
+      "score_delta_gpt_minus_mini": -0.0215,
+      "gpt_profit": -1017274.0,
+      "mini_profit": 675288.0,
+      "profit_delta_gpt_minus_mini": -1692562.0
+    },
+    {
+      "episode": "2026-08-29",
+      "gpt_score": 0.5189,
+      "mini_score": 0.5106,
+      "score_delta_gpt_minus_mini": 0.0083,
+      "gpt_profit": 1266772.0,
+      "mini_profit": 849269.0,
+      "profit_delta_gpt_minus_mini": 417503.0
+    },
+    {
+      "episode": "2026-09-13",
+      "gpt_score": 0.5409,
+      "mini_score": 0.5141,
+      "score_delta_gpt_minus_mini": 0.0268,
+      "gpt_profit": 4382260.0,
+      "mini_profit": 1205506.0,
+      "profit_delta_gpt_minus_mini": 3176754.0
+    },
+    {
+      "episode": "2026-09-28",
+      "gpt_score": 0.5612,
+      "mini_score": 0.5155,
+      "score_delta_gpt_minus_mini": 0.0457,
+      "gpt_profit": 4065607.0,
+      "mini_profit": 1499359.0,
+      "profit_delta_gpt_minus_mini": 2566248.0
+    }
+  ],
+  "outputs": {
+    "long_csv": "analysis_outputs/sft_metrics_all_long.csv",
+    "wide_csv": "analysis_outputs/sft_metrics_all_wide.csv",
+    "gpt_wide_csv": "analysis_outputs/sft_metrics_gpt5_4_wide.csv",
+    "mini_wide_csv": "analysis_outputs/sft_metrics_gpt5_4mini_wide.csv",
+    "gpt_oss_sft_wide_csv": "analysis_outputs/sft_metrics_long_horizon_trend_gpt_oss_sft_wide.csv",
+    "gpt_oss_rl_wide_csv": "analysis_outputs/sft_metrics_long_horizon_trend_gpt_oss_rl_wide.csv",
+    "summary_csv": "analysis_outputs/sft_run_summary.csv",
+    "targets_json": "analysis_outputs/long_horizon_trend_gpt_oss_targets.json",
+    "charts": [
+      "analysis_outputs/charts/avg_environment_reward_by_step.svg",
+      "analysis_outputs/charts/avg_bank_balance_by_step.svg",
+      "analysis_outputs/charts/avg_customer_satisfaction_by_step.svg",
+      "analysis_outputs/charts/avg_daily_sales_capacity_by_step.svg",
+      "analysis_outputs/charts/avg_inventory_value_by_step.svg",
+      "analysis_outputs/charts/episode_score_by_model.svg",
+      "analysis_outputs/charts/ending_profit_delta_gpt_minus_mini.svg"
+    ]
+  }
+}

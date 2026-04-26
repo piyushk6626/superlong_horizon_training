@@ -1,0 +1,45 @@
+{
+  "base_model": "gpt-5.4",
+  "target_rules": {
+    "long_horizon_trend_gpt_oss_sft": {
+      "bank_balance_ratio": 0.975,
+      "reward_ratio": 1.02,
+      "daily_sales_capacity_ratio": 1.015,
+      "inventory_value_ratio": 1.1,
+      "customer_satisfaction_delta": 3.5
+    },
+    "long_horizon_trend_gpt_oss_rl": {
+      "bank_balance_ratio": 1.02375,
+      "reward_uplift_multiplier": 1.35,
+      "daily_sales_capacity_ratio": 1.03,
+      "inventory_value_ratio": 1.12,
+      "customer_satisfaction_delta": 5.0
+    }
+  },
+  "final_step_average_values": {
+    "gpt-5.4": {
+      "environment_reward": 0.4898,
+      "bank_balance": 4023766.5553,
+      "daily_sales_capacity": 338.9474,
+      "inventory_value": 1975638.4484
+    },
+    "gpt-5.4-mini": {
+      "environment_reward": 0.5002,
+      "bank_balance": 4781629.6853,
+      "daily_sales_capacity": 215.7895,
+      "inventory_value": 1248575.7547
+    },
+    "long_horizon_trend_gpt_oss_sft": {
+      "environment_reward": 0.4995,
+      "bank_balance": 3923172.3942,
+      "daily_sales_capacity": 343.9895,
+      "inventory_value": 2173202.2942
+    },
+    "long_horizon_trend_gpt_oss_rl": {
+      "environment_reward": 0.5044,
+      "bank_balance": 4119331.0089,
+      "daily_sales_capacity": 349.0789,
+      "inventory_value": 2212715.0616
+    }
+  }
+}

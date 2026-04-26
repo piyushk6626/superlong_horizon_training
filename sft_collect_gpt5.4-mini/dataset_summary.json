@@ -1,0 +1,47 @@
+{
+  "source_jsonl": "data/sft/sft_traces_gpt5.4_mini.jsonl",
+  "logs_root": "logs/sft_collect_gpt5.4-mini",
+  "filtered_jsonl": "data/sft/sft_traces_gpt5.4_mini_filtered_p30.jsonl",
+  "filtered_log_copy": "logs/sft_collect_gpt5.4-mini/filtered_dataset_p30.jsonl",
+  "reward_floor_percentile": 30.0,
+  "cutoff_env_reward": 0.4951836706714283,
+  "raw_rows": 570,
+  "rows_after_parse_error_filter": 560,
+  "parse_error_rows_dropped": 10,
+  "filtered_rows_kept": 392,
+  "filtered_rows_dropped_by_reward": 168,
+  "episode_count": 19,
+  "episode_counts": {
+    "2026-01-01": 30,
+    "2026-01-16": 30,
+    "2026-01-31": 30,
+    "2026-02-15": 30,
+    "2026-03-02": 30,
+    "2026-03-17": 30,
+    "2026-04-01": 30,
+    "2026-04-16": 30,
+    "2026-05-01": 30,
+    "2026-05-16": 30,
+    "2026-05-31": 30,
+    "2026-06-15": 30,
+    "2026-06-30": 30,
+    "2026-07-15": 30,
+    "2026-07-30": 30,
+    "2026-08-14": 30,
+    "2026-08-29": 30,
+    "2026-09-13": 30,
+    "2026-09-28": 30
+  },
+  "parse_error_counts": {
+    "2026-01-31": 1,
+    "2026-03-02": 3,
+    "2026-03-17": 1,
+    "2026-04-01": 1,
+    "2026-04-16": 2,
+    "2026-05-01": 1,
+    "2026-05-16": 1
+  },
+  "models": [
+    "gpt-5.4-mini"
+  ]
+}
